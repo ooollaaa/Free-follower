@@ -1,0 +1,13 @@
+{
+  "name": "telegram-bot",
+  "version": "1.0.0",
+  "main": "index.js",
+  "dependencies": {
+    "telegraf": "^4.16.0"
+  },
+  "scripts": {
+    "start": "node index.js"
+  }
+}
+
+
